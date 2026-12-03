@@ -13,7 +13,7 @@ int main() {
             game.crossDoor();
         } else if (useroption == 4) {
 
-
+            game.fight(); // Po ruq e se habara eliminado esto
             if (!std::empty(game.getEntitiesCurrentRoom())) {
                 game.crossDoor();
             }
